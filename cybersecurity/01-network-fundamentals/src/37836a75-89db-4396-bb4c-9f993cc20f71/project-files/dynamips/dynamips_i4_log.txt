@@ -1,0 +1,36 @@
+2026-08-15T16:17:22.674Z HYPERVISOR: Release 0.2.24-nojit/Linux (tag 2023010200)
+2026-08-15T16:17:22.674Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 37683.
+2026-08-15T16:17:22.675Z HYPERVISOR: exec_cmd: hypervisor version 
+2026-08-15T16:17:22.675Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips 
+2026-08-15T16:17:22.675Z GENERAL: working_dir=/home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips
+2026-08-15T16:17:22.675Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips/0769641a-9662-413f-b235-0d325e877d68 
+2026-08-15T16:17:22.675Z GENERAL: working_dir=/home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips/0769641a-9662-413f-b235-0d325e877d68
+2026-08-15T16:17:22.675Z HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+2026-08-15T16:17:22.676Z VM: VM R2 created.
+2026-08-15T16:17:22.676Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+2026-08-15T16:17:22.676Z HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+2026-08-15T16:17:22.676Z HYPERVISOR: exec_cmd: vm set_ram R2 256 
+2026-08-15T16:17:22.676Z HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+2026-08-15T16:17:22.681Z HYPERVISOR: exec_cmd: vm set_ios R2 /home/varya/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+2026-08-15T16:17:22.686Z HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+2026-08-15T16:17:22.686Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+2026-08-15T16:17:22.686Z HYPERVISOR: exec_cmd: c3745 set_mac_addr R2 c402.0905.0000 
+2026-08-15T16:17:22.921Z HYPERVISOR: exec_cmd: nio create_udp udp-c760db41-b425-43d9-b573-e76781bfbf41 10010 127.0.0.1 10011 
+2026-08-15T16:17:23.127Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-c760db41-b425-43d9-b573-e76781bfbf41 
+2026-08-15T16:17:23.127Z HYPERVISOR: exec_cmd: vm get_status R2 
+2026-08-15T16:17:38.388Z HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+2026-08-15T16:17:38.390Z HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-08-15T16:17:38.390Z HYPERVISOR: exec_cmd: vm get_status R2 
+2026-08-15T16:17:38.390Z HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+2026-08-15T16:17:38.390Z HYPERVISOR: exec_cmd: vm start R2 
+2026-08-15T17:11:56.031Z HYPERVISOR: exec_cmd: vm get_status R2 
+2026-08-15T17:11:56.031Z HYPERVISOR: exec_cmd: vm stop R2 
+2026-08-15T17:11:56.236Z VM: VM R2 shutdown.
+2026-08-15T17:11:56.237Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2026-08-15T17:12:06.868Z HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+2026-08-15T17:12:06.868Z HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/varya/GNS3/projects/cc5cfc7c-1f68-4641-88c8-a82a579c76c8/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-08-15T17:12:06.869Z HYPERVISOR: exec_cmd: vm get_status R2 
+2026-08-15T17:12:06.869Z HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+2026-08-15T17:12:06.869Z HYPERVISOR: exec_cmd: vm start R2 
+2026-08-15T17:23:07.159Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2026-08-15T17:23:07.163Z HYPERVISOR: exec_cmd: vm extract_config R2 

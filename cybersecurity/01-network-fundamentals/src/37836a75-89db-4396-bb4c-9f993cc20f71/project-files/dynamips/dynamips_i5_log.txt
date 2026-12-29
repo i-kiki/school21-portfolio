@@ -1,0 +1,27 @@
+2026-08-15T17:29:27.832Z HYPERVISOR: Release 0.2.24-nojit/Linux (tag 2023010200)
+2026-08-15T17:29:27.832Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 49137.
+2026-08-15T17:29:27.833Z HYPERVISOR: exec_cmd: hypervisor version 
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/37836a75-89db-4396-bb4c-9f993cc20f71/project-files/dynamips 
+2026-08-15T17:29:27.835Z GENERAL: working_dir=/home/varya/GNS3/projects/37836a75-89db-4396-bb4c-9f993cc20f71/project-files/dynamips
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/37836a75-89db-4396-bb4c-9f993cc20f71/project-files/dynamips/92b269ae-dc4c-4616-ac58-20aeb4a5e366 
+2026-08-15T17:29:27.835Z GENERAL: working_dir=/home/varya/GNS3/projects/37836a75-89db-4396-bb4c-9f993cc20f71/project-files/dynamips/92b269ae-dc4c-4616-ac58-20aeb4a5e366
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+2026-08-15T17:29:27.835Z VM: VM R1 created.
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5004 
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+2026-08-15T17:29:27.835Z HYPERVISOR: exec_cmd: vm set_ram R1 256 
+2026-08-15T17:29:27.836Z HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+2026-08-15T17:29:27.836Z HYPERVISOR: exec_cmd: vm set_ios R1 /home/varya/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+2026-08-15T17:29:27.836Z HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+2026-08-15T17:29:27.837Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5004 
+2026-08-15T17:29:27.837Z HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c401.08e8.0000 
+2026-08-15T17:29:27.879Z HYPERVISOR: exec_cmd: nio create_udp udp-89c1709f-d554-404c-89ac-c3846f4ecb38 10014 127.0.0.1 10015 
+2026-08-15T17:29:28.088Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-89c1709f-d554-404c-89ac-c3846f4ecb38 
+2026-08-15T17:29:28.088Z HYPERVISOR: exec_cmd: vm get_status R1 
+2026-08-15T17:29:47.514Z HYPERVISOR: exec_cmd: vm get_status R1 
+2026-08-15T17:29:47.514Z HYPERVISOR: exec_cmd: vm extract_config R1 
+2026-08-15T17:29:47.515Z HYPERVISOR: exec_cmd: vm delete R1 
+2026-08-15T17:29:47.515Z VM: VM R1 destroyed.
+2026-08-15T17:29:47.517Z HYPERVISOR: exec_cmd: hypervisor stop 
+2026-08-15T17:29:47.856Z HYPERVISOR: Stopped.
+2026-08-15T17:29:47.856Z GENERAL: reset done.

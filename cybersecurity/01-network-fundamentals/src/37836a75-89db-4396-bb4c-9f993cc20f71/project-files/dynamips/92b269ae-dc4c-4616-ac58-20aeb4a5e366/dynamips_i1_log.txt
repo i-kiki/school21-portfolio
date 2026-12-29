@@ -1,0 +1,45 @@
+2026-07-28T15:40:36.292Z HYPERVISOR: Release 0.2.24-nojit/Linux (tag 2023010200)
+2026-07-28T15:40:36.292Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 38087.
+2026-07-28T15:40:36.299Z HYPERVISOR: exec_cmd: hypervisor version 
+2026-07-28T15:40:36.299Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips 
+2026-07-28T15:40:36.299Z GENERAL: working_dir=/home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/898097d2-bbec-43fe-a431-3991e4e3d40c 
+2026-07-28T15:40:36.300Z GENERAL: working_dir=/home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/898097d2-bbec-43fe-a431-3991e4e3d40c
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+2026-07-28T15:40:36.300Z VM: VM R1 created.
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: vm set_ram R1 256 
+2026-07-28T15:40:36.300Z HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+2026-07-28T15:40:36.301Z HYPERVISOR: exec_cmd: vm set_ios R1 /home/varya/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+2026-07-28T15:40:36.301Z HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+2026-07-28T15:40:36.593Z HYPERVISOR: exec_cmd: vm set_ios R1 /home/varya/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+2026-07-28T15:40:46.672Z HYPERVISOR: exec_cmd: nio create_udp udp-af4a3190-1544-45a0-b6ca-d322ed52f7d6 10002 127.0.0.1 10003 
+2026-07-28T15:40:46.883Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-af4a3190-1544-45a0-b6ca-d322ed52f7d6 
+2026-07-28T15:40:46.883Z HYPERVISOR: exec_cmd: vm get_status R1 
+2026-07-28T15:43:30.610Z HYPERVISOR: exec_cmd: vm create Ghost 0 c3745 
+2026-07-28T15:43:30.611Z VM: VM Ghost created.
+2026-07-28T15:43:30.612Z HYPERVISOR: exec_cmd: vm set_ios Ghost /home/varya/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+2026-07-28T15:43:30.612Z HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+2026-07-28T15:43:30.612Z HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-07-28T15:43:30.612Z HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+2026-07-28T15:43:30.612Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2026-07-28T15:43:30.613Z HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+2026-07-28T15:43:30.614Z HYPERVISOR: exec_cmd: vm start Ghost 
+2026-07-28T15:43:31.016Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2026-07-28T15:43:31.218Z HYPERVISOR: exec_cmd: vm stop Ghost 
+2026-07-28T15:43:31.617Z VM: VM Ghost shutdown.
+2026-07-28T15:43:31.618Z HYPERVISOR: exec_cmd: vm extract_config Ghost 
+2026-07-28T15:43:31.619Z HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+2026-07-28T15:43:31.619Z VM: VM Ghost destroyed.
+2026-07-28T15:43:31.622Z HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+2026-07-28T15:43:31.622Z HYPERVISOR: exec_cmd: vm set_ghost_file R1 /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-07-28T15:43:31.622Z HYPERVISOR: exec_cmd: vm get_status R1 
+2026-07-28T15:43:31.623Z HYPERVISOR: exec_cmd: vm set_config R1 configs/i1_startup-config.cfg 
+2026-07-28T15:43:31.624Z HYPERVISOR: exec_cmd: vm start R1 
+2026-07-28T15:43:55.794Z HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+2026-07-28T15:43:55.795Z HYPERVISOR: exec_cmd: vm set_ghost_file R1 /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-07-28T15:43:55.795Z HYPERVISOR: exec_cmd: vm get_status R1 
+2026-07-28T15:44:39.413Z HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+2026-07-28T15:44:39.414Z HYPERVISOR: exec_cmd: vm set_ghost_file R1 /home/varya/GNS3/projects/71c09316-1723-43ff-a521-99844e7aa509/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+2026-07-28T15:44:39.415Z HYPERVISOR: exec_cmd: vm get_status R1 
