@@ -1,12 +1,20 @@
-# Игра «Жизнь»
+# `> Game of Life_`
 
-Командная работа: консольная визуализация клеточного автомата на C. Личный вклад следует уточнить отдельно.
+![School 21](https://img.shields.io/badge/SCHOOL%2021-LEARNING%20PROJECT-0a2112?style=for-the-badge&labelColor=06140b&color=164e2b)
 
-**Оригинальный проект:** D12P02 · Школа 21  
-**Материалы:** [src](./src/)
+`SCHOOL 21 / D12P02` · C
 
-> Описание основано на условиях и именах предоставленных файлов; выполнение всех пунктов и запуск пока не проверялись.
+A team assignment exploring a terminal-based visualisation of a cellular automaton.
 
-## Файлы
+## `> learning objectives`
 
-Исходные материалы находятся в папке `src`. Описание задания: [TASK.md](./TASK.md).
+C · cellular automata · terminal output · teamwork
+
+## `> project files`
+
+The submitted materials are in [`src/`](./src/). Check the files and the original learning environment for dependencies and run instructions; commands have not been independently verified.
+
+**Team project:** individual contributions are not specified here.
+
+<sub>Topics summarise the supplied assignment and submitted files; they do not claim independent verification of every task.</sub>
+

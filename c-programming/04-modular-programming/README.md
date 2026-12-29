@@ -1,12 +1,18 @@
-# Многофайловые программы
+# `> Modular C Projects_`
 
-Модули, заголовочные файлы, повторное использование функций и Makefile.
+![School 21](https://img.shields.io/badge/SCHOOL%2021-LEARNING%20PROJECT-0a2112?style=for-the-badge&labelColor=06140b&color=164e2b)
 
-**Оригинальный проект:** D09T06 · Школа 21  
-**Материалы:** [src](./src/)
+`SCHOOL 21 / D09T06` · C · Make
 
-> Описание основано на условиях и именах предоставленных файлов; выполнение всех пунктов и запуск пока не проверялись.
+Work with an existing multi-file C project, shared functions and build configuration.
 
-## Файлы
+## `> learning objectives`
 
-Исходные материалы находятся в папке `src`. Описание задания: [TASK.md](./TASK.md).
+Modular design · header files · reusable functions · Makefile
+
+## `> project files`
+
+The submitted materials are in [`src/`](./src/). Check the files and the original learning environment for dependencies and run instructions; commands have not been independently verified.
+
+<sub>Topics summarise the supplied assignment and submitted files; they do not claim independent verification of every task.</sub>
+

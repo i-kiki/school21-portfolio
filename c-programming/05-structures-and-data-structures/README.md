@@ -1,12 +1,18 @@
-# Структуры, списки и стек
+# `> Structures, Lists & Stack_`
 
-Учебный проект на C со структурами, связанным списком, стеком и тестовыми файлами.
+![School 21](https://img.shields.io/badge/SCHOOL%2021-LEARNING%20PROJECT-0a2112?style=for-the-badge&labelColor=06140b&color=164e2b)
 
-**Оригинальный проект:** D10T07 · Школа 21  
-**Материалы:** [src](./src/)
+`SCHOOL 21 / D10T07` · C · Make
 
-> Описание основано на условиях и именах предоставленных файлов; выполнение всех пунктов и запуск пока не проверялись.
+Explore structures and introductory data structures using a door-management exercise.
 
-## Файлы
+## `> learning objectives`
 
-Исходные материалы находятся в папке `src`. Описание задания: [TASK.md](./TASK.md).
+Structures · linked lists · stacks · test files · Makefile
+
+## `> project files`
+
+The submitted materials are in [`src/`](./src/). Check the files and the original learning environment for dependencies and run instructions; commands have not been independently verified.
+
+<sub>Topics summarise the supplied assignment and submitted files; they do not claim independent verification of every task.</sub>
+
